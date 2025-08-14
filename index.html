@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My Interactive Photo Gallery</h1>
+  
+  <div class="gallery">
+    <div class="photo">
+      <img src="images/download.png" alt="Photo 1" 
+           onmouseover="showCaption(this)" 
+           onmouseout="hideCaption(this)">
+      <p class="caption">This is Photo 1</p>
+    </div>
+    <div class="photo">
+      <img src="images/download2.jpg" alt="Photo 2" 
+           onmouseover="showCaption(this)" 
+           onmouseout="hideCaption(this)">
+      <p class="caption">This is Photo 2</p>
+    </div>
+    <div class="photo">
+      <img src="images/download3.jpg" alt="Photo 3" 
+           onmouseover="showCaption(this)" 
+           onmouseout="hideCaption(this)">
+      <p class="caption">This is Photo 3</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

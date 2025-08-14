@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+}
+
+.photo {
+  position: relative;
+  margin: 10px;
+  flex: 1 1 100%; /* Mobile default: 1 cột */
+}
+
+.photo img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.photo img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.caption {
+  display: none;
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 5px;
+  border-radius: 0 0 8px 8px;
+}
+
+/* Tablet view (>= 772px) */
+@media (min-width: 772px) {
+  .photo {
+    flex: 1 1 45%;
+  }
+  .photo img {
+    max-height: 30vh;
+  }
+}
+
+/* Desktop view (>= 998px) */
+@media (min-width: 998px) {
+  .photo {
+    flex: 1 1 30%;
+  }
+}
